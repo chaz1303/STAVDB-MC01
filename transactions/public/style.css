@@ -1,0 +1,68 @@
+:root {
+    color-scheme: light;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #17212b;
+    background: #f3f6f9;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+    width: min(1200px, calc(100% - 32px));
+    margin: 36px auto;
+}
+
+header, .toolbar, .price-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header { justify-content: space-between; margin-bottom: 24px; }
+h1 { margin: 4px 0 8px; }
+p { color: #586574; }
+.eyebrow { margin: 0; color: #176b87; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+
+button, input {
+    min-height: 38px;
+    border: 1px solid #c6d0d9;
+    border-radius: 6px;
+    padding: 8px 11px;
+    font: inherit;
+}
+
+button { cursor: pointer; color: white; background: #176b87; border-color: #176b87; }
+button:disabled { cursor: wait; opacity: .6; }
+button.secondary { color: #243746; background: white; border-color: #c6d0d9; }
+
+.status-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+.status-grid article, .panel { border: 1px solid #dce3e9; border-radius: 10px; background: white; }
+.status-grid article { display: grid; gap: 8px; padding: 16px; }
+.status-grid span { color: #586574; font-size: .88rem; }
+.status-grid strong { font-size: 1rem; }
+.panel { padding: 18px; }
+.outbox-panel { margin-bottom: 16px; }
+.outbox-panel h2 { margin: 0; font-size: 1.1rem; }
+.outbox-panel p { margin: 8px 0; }
+.login-panel { display: grid; gap: 12px; width: min(360px, 100%); margin: 15vh auto; padding: 24px; border: 1px solid #dce3e9; border-radius: 10px; background: white; }
+.login-panel[hidden], #application[hidden] { display: none; }
+.toolbar { flex-wrap: wrap; margin-bottom: 10px; }
+.toolbar input { width: min(360px, 100%); }
+#notice { min-height: 24px; }
+#notice.error { color: #b3261e; }
+#notice.success { color: #167447; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 10px 8px; border-bottom: 1px solid #e7edf1; vertical-align: middle; }
+th { color: #4a5967; font-size: .84rem; }
+td { font-size: .92rem; }
+.price-form input { width: 105px; }
+.price-form button { min-height: 34px; }
+.footnote { margin-top: 16px; font-size: .88rem; }
+
+@media (max-width: 760px) {
+    header { align-items: flex-start; flex-direction: column; }
+    .status-grid { grid-template-columns: repeat(2, 1fr); }
+}

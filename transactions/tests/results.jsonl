@@ -1,0 +1,9 @@
+{"timestamp":"2026-11-26T15:48:44+00:00","case":"step3-case1-concurrent-reads","iteration":1,"status":"passed","details":{"product_id":2,"node_ids":[1,2],"versions":[13,13]}}
+{"timestamp":"2026-11-26T15:48:44+00:00","case":"step3-case2-write-with-concurrent-reads","iteration":1,"status":"passed","details":{"product_id":2,"writer_status":200,"result_version":14,"result_price":"8272.84"}}
+{"timestamp":"2026-11-26T15:48:44+00:00","case":"step3-case3-conflicting-writes","iteration":1,"status":"passed","details":{"product_id":2,"response_statuses":[200,409],"final_version":15,"final_price":"8272.95"}}
+{"timestamp":"2026-11-26T15:48:44+00:00","case":"step3-case1-concurrent-reads","iteration":2,"status":"passed","details":{"product_id":2,"node_ids":[1,2],"versions":[15,15]}}
+{"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case2-write-with-concurrent-reads","iteration":2,"status":"passed","details":{"product_id":2,"writer_status":200,"result_version":16,"result_price":"8272.97"}}
+{"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case3-conflicting-writes","iteration":2,"status":"passed","details":{"product_id":2,"response_statuses":[200,409],"final_version":17,"final_price":"8273.09"}}
+{"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case1-concurrent-reads","iteration":3,"status":"passed","details":{"product_id":2,"node_ids":[1,2],"versions":[17,17]}}
+{"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case2-write-with-concurrent-reads","iteration":3,"status":"passed","details":{"product_id":2,"writer_status":200,"result_version":18,"result_price":"8273.12"}}
+{"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case3-conflicting-writes","iteration":3,"status":"passed","details":{"product_id":2,"response_statuses":[200,409],"final_version":19,"final_price":"8273.25"}}
