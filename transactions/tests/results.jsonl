@@ -7,3 +7,12 @@
 {"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case1-concurrent-reads","iteration":3,"status":"passed","details":{"product_id":2,"node_ids":[1,2],"versions":[17,17]}}
 {"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case2-write-with-concurrent-reads","iteration":3,"status":"passed","details":{"product_id":2,"writer_status":200,"result_version":18,"result_price":"8273.12"}}
 {"timestamp":"2026-11-26T15:48:45+00:00","case":"step3-case3-conflicting-writes","iteration":3,"status":"passed","details":{"product_id":2,"response_statuses":[200,409],"final_version":19,"final_price":"8273.25"}}
+{"timestamp":"2026-12-04T13:05:48+00:00","case":"step3-case1-concurrent-reads","iteration":1,"status":"passed","details":{"product_id":2,"node_ids":[1,2],"versions":[1,1]}}
+{"timestamp":"2026-12-04T13:05:48+00:00","case":"step3-case2-write-with-concurrent-reads","iteration":1,"status":"passed","details":{"product_id":2,"writer_status":200,"result_version":2,"result_price":"8270.18"}}
+{"timestamp":"2026-12-04T13:05:48+00:00","case":"step3-case3-conflicting-writes","iteration":1,"status":"passed","details":{"product_id":2,"response_statuses":[200,409],"final_version":3,"final_price":"8270.29"}}
+{"timestamp":"2026-12-04T13:05:49+00:00","case":"step3-case1-concurrent-reads","iteration":2,"status":"passed","details":{"product_id":2,"node_ids":[1,2],"versions":[3,3]}}
+{"timestamp":"2026-12-04T13:05:49+00:00","case":"step3-case2-write-with-concurrent-reads","iteration":2,"status":"passed","details":{"product_id":2,"writer_status":200,"result_version":4,"result_price":"8270.31"}}
+{"timestamp":"2026-12-04T13:05:49+00:00","case":"step3-case3-conflicting-writes","iteration":2,"status":"passed","details":{"product_id":2,"response_statuses":[200,409],"final_version":5,"final_price":"8270.43"}}
+{"timestamp":"2026-12-04T13:05:49+00:00","case":"step3-case1-concurrent-reads","iteration":3,"status":"passed","details":{"product_id":2,"node_ids":[1,2],"versions":[5,5]}}
+{"timestamp":"2026-12-04T13:05:49+00:00","case":"step3-case2-write-with-concurrent-reads","iteration":3,"status":"passed","details":{"product_id":2,"writer_status":200,"result_version":6,"result_price":"8270.46"}}
+{"timestamp":"2026-12-04T13:05:49+00:00","case":"step3-case3-conflicting-writes","iteration":3,"status":"passed","details":{"product_id":2,"response_statuses":[200,409],"final_version":7,"final_price":"8270.59"}}
